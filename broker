@@ -115,7 +115,7 @@ JAVA_ARGS+=( "${JAVA_MEM_ARGS[@]}" "${JAVA_ARGS_APPEND[@]}")
 CMD=(
 	java
 		"${JAVA_ARGS[@]}"
-		-Dhawtio.role="${HAWTIO_ROLE}"
+		-Dhawtio.roles="${HAWTIO_ROLE}"
 		-Djava.security.auth.login.config="${ARTEMIS_INSTANCE_ETC}/login.config"
 		${ARTEMIS_CLUSTER_PROPS}
 		-classpath "${CLASSPATH}"
